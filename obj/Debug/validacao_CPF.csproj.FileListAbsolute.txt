@@ -1,0 +1,8 @@
+C:\Users\Vitor\Desktop\Programacao\validacao_CPF\bin\Debug\validacao_CPF.exe.config
+C:\Users\Vitor\Desktop\Programacao\validacao_CPF\bin\Debug\validacao_CPF.exe
+C:\Users\Vitor\Desktop\Programacao\validacao_CPF\bin\Debug\validacao_CPF.pdb
+C:\Users\Vitor\Desktop\Programacao\validacao_CPF\obj\Debug\validacao_CPF.csproj.AssemblyReference.cache
+C:\Users\Vitor\Desktop\Programacao\validacao_CPF\obj\Debug\validacao_CPF.csproj.CoreCompileInputs.cache
+C:\Users\Vitor\Desktop\Programacao\validacao_CPF\obj\Debug\validacao_CPF.exe
+C:\Users\Vitor\Desktop\Programacao\validacao_CPF\obj\Debug\validacao_CPF.pdb
+C:\Users\Vitor\Desktop\Programacao\validacao_CPF\obj\Debug\validacao_CPF.exe.config
